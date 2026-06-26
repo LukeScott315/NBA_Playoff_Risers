@@ -14,4 +14,4 @@ accuracy) playoff vs regular season BPM.
 
 Unlike some of my other projects, this is descriptive and not a prediction model. Also note that BPM is very
 obviously box score based, so it isn't perfect in context but it helps paint a picture. Full analysis is in
-NBA_Playoff_Risers.ipynb (with two Knicks players in the top five, may I mention)
+NBA Playoff Risers.ipynb (with two Knicks players in the top five, may I mention)
